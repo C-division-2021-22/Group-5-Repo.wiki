@@ -8,3 +8,7 @@
 |4.|will you use the machine just to draw patterns or both draw and colour?|both to draw the pattern as well as colouring them |---|yes|---|
 |5.|will the machine work on rechargeable batteries or an AC supply|both |---|yes|---|
 |6.|Does the machine draw patterns only on ground(sheets) or also in wall ?|  can be both|---|yes|---| 
+|7.|should the machine be water resistant ?|yes,the machine should be water resistant|---|---|yes|
+|8.|do you draw small patterns or large patterns ? If large,how much large are we talking about ?|I draw only small patterns of 4*4sqfoot size|---|---|yes|
+|9.|will you use only dry colour or even the wet colours to draw the patterns ?|it can be both|---|yes|---|
+|10.|can we add any indicator when the ink is finished in the pen ?|yes,you can add that|---|yes|---|
