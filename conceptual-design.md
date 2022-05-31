@@ -12,3 +12,8 @@
 |8.|do you draw small patterns or large patterns ? If large,how much large are we talking about ?|I draw only small patterns of 4*4sqfoot size|---|---|yes|
 |9.|will you use only dry colour or even the wet colours to draw the patterns ?|it can be both|---|yes|---|
 |10.|can we add any indicator when the ink is finished in the pen ?|yes,you can add that|---|yes|---|
+|11.|How many patterns do you want to draw in a day?|2-3 drawings in a day|---|---|yes|
+|12.|Do you want any indicator for the movement of the pen?|yes|---|yes|yes|
+|13.|Can we add an lcd screen or led indicator to display the completion message?|yes, you can add that|---|yes|---|
+|14.|Till what time do you want the product to be ready?|in 2 months or before that as soon as possible|---|---|yes|
+|15.|What is your budget for this machine?|I can afford 3500rs for each machine|---|---|yes|
