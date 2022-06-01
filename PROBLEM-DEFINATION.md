@@ -1,5 +1,7 @@
-# Activity 1
-## client and designer interaction 
+# **NEED STATEMENT** :
+ **In an art and craft supply store,there is need for a machine which can draw ,drawing or patterns**..
+## Activity 1.1
+### client and designer interaction: 
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVES|FUNCTIONS|CONSTRAINTS|
 |------|---------|-------|-----------|----------|---------|
 |1.|Which type of machine do you need ?|A pattern drawing machine.| Yes |---|---|
@@ -17,3 +19,29 @@
 |13.|Can we add an lcd screen or led indicator to display the completion message?|Yes, you can add that|---|Yes|---|
 |14.|Till what time do you want the product to be ready?|in 2 months or before that as soon as possible|---|---|Yes|
 |15.|What is your budget for this machine?|I can afford 3500rs for each machine|---|---|Yes|
+|16.|   |   |   |   |   |
+|17.|   |   |   |   |   |
+|18.|  |   |    |   |   |
+|19.|   |   |   |   |    |
+|20.|  |    |    |   |    |
+
+## clients objectives:
+|SL NO.|OBJECTIVES |
+|-----|-----------|
+|1.|A need of pattern drawing machine |
+|2.|machine should be portable and easy to carry|
+|3.|machine should have 1 ltr colour tank capacity|
+|4.| the machine should be fully automatic |
+
+### problem defination 1.1 :
+ design a fully automatic portable pattern drawing machine with 1 ltr colour tank capacity
+
+## clients constraints :
+|SL.NO|CONSTRAINTS|
+|1.|the machine should complete the pattern in 1 hour|
+|2.|the size of the machine should be 4 * 4 sq foot |
+|3.|the machine should be water resistant |
+|4.|the machine should be ready before 2 months|
+|5.|the budget of the machine should be less than 3500 Rs|
+
+### problem defination 1.2:
