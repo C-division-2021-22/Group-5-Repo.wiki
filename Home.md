@@ -1,6 +1,6 @@
 # _Introduction of the group-05_
 ## group mentor = _**B G koujalagi**_
-|SI NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
+|SI NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTOES|
 |----|---------|------|-------|-----|-----|
 |1.|**CHANDSAB ENGINEER**|COMPUTER SCIENCE|GAMING,CODING|BELAGAVI|![chand 1](https://user-images.githubusercontent.com/105493137/168481325-4c410c20-0c66-4c11-abf1-27a2914a9e2b.jpeg)
 |2.|**ROHIT.M.HOSALLI**|ELECTRONICS AND COMMUNICATIONS|CYCLING,TRAVELLING|BELAGAVI|![WhatsApp Image 2022-05-16 at 6 27 36 PM](https://user-images.githubusercontent.com/105492825/168599933-e8631365-a2ca-42c0-969a-dab236092a56.jpeg)
