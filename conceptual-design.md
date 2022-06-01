@@ -2,9 +2,9 @@
 ## client and designer interaction 
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVES|FUNCTIONS|CONSTRAINTS|
 |------|---------|-------|-----------|----------|---------|
-|1.|Which type of machine do you need ?|A pattern drawing machine | Yes |---|--|
+|1.|Which type of machine do you need ?|A pattern drawing machine? | Yes |---|---|
 |2.|How much time taken to complete a pattern ?|1 hour |---|---|Yes|
-|3.|What is the dimensions of the machine you require?|4*4 sqfoot full size plotter|---|---|Yes|
+|3.|What is the dimensions of the machine you require?|4*4 sqfoot full size plotter?|---|---|Yes|
 |4.|will you use the machine just to draw patterns or both draw and colour?|both to draw the pattern as well as colouring them |---|Yes|---|
 |5.|will the machine work on rechargeable batteries or an AC supply|both |---|Yes|---|
 |6.|Does the machine draw patterns only on ground(sheets) or also in wall ?|  can be both|---|Yes|---| 
