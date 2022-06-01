@@ -14,8 +14,8 @@
 |8.|do you draw small patterns or large patterns? If large, how much large are we talking about?|I draw only small patterns of 4*4sqfoot size|---|---|Yes|
 |9.|will you use only dry colours or even the wet colours to draw the patterns ?|it can be both|---|Yes|---|
 |10.|can we add any indicator when the ink is finished in the pen ?|Yes,you can add that|---|Yes|---|
-|11.|How many patterns do you want to draw in a day?|2-3 drawings in a day|---|---|Yes|
-|12.|Do you want any indicator for the movement of the pen?|Yes|---|Yes|
+|11.|Should the machine be fixed or portable (easy to use ) ?|the machine must be portable and easy to use |yes|---|---|
+|12.|Do you want any indicator for the movement of the pen?|yes|---|Yes|---|
 |13.|Can we add an lcd screen or led indicator to display the completion message?|Yes, you can add that|---|Yes|---|
 |14.|Till what time do you want the product to be ready?|in 2 months or before that as soon as possible|---|---|Yes|
 |15.|What is your budget for this machine?|I can afford 3500rs for each machine|---|---|Yes|
@@ -25,7 +25,7 @@
 |19.|   |   |   |   |    |
 |20.|  |    |    |   |    |
 
-## clients objectives:
+## Clients objectives:
 |SL NO.|OBJECTIVES |
 |-----|-----------|
 |1.|A need of pattern drawing machine |
@@ -33,10 +33,10 @@
 |3.|machine should have 1 ltr colour tank capacity|
 |4.| the machine should be fully automatic |
 
-### problem defination 1.1 :
+### Problem definition 1.1 :
  design a fully automatic portable pattern drawing machine with 1 ltr colour tank capacity
 
-## clients constraints :
+## Clients constraints :
 |SL.NO|CONSTRAINTS|
 |---|------|
 |1.|the machine should complete the pattern in 1 hour|
@@ -46,5 +46,14 @@
 |5.|the budget of the machine should be less than 3500 Rs|
 |6.|the maximum weight of the machine should be 2 kg|
 
-### problem defination 1.2:
+### Problem definition 1.2:
+design a fully automatic portable pattern drawing machine with 1 ltr colour tank capacity. The machine should complete the pattern in just 1 hour and the size of the machine should not exceed 4*4 sqfoot . The machine manufactured should be water resistant and the its weight should not exceed 2kgs.the budget of the machine should not exceed 3500rs and the machine should be manufactured within 2 months of time 
+
+## Design functions :
+|SL.NO|functions|
+|---|------|
+
+
+
+
  
