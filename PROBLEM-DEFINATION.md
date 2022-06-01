@@ -44,5 +44,7 @@
 |3.|the machine should be water resistant |
 |4.|the machine should be ready before 2 months|
 |5.|the budget of the machine should be less than 3500 Rs|
+|6.|the maximum weight of the machine should be 2 kg|
 
 ### problem defination 1.2:
+ 
