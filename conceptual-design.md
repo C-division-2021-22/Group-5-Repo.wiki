@@ -14,6 +14,6 @@
 |10.|can we add any indicator when the ink is finished in the pen ?|Yes,you can add that|---|Yes|---|
 |11.|How many patterns do you want to draw in a day?|2-3 drawings in a day|---|---|Yes|
 |12.|Do you want any indicator for the movement of the pen?|Yes|---|Yes|
-|13.|Can we add an lcd screen or led indicator to display the completion message?|yes, you can add that|---|Yes|---|
+|13.|Can we add an lcd screen or led indicator to display the completion message?|Yes, you can add that|---|Yes|---|
 |14.|Till what time do you want the product to be ready?|in 2 months or before that as soon as possible|---|---|Yes|
 |15.|What is your budget for this machine?|I can afford 3500rs for each machine|---|---|Yes|
