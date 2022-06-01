@@ -19,11 +19,11 @@
 |13.|Can we add an lcd screen or led indicator to display the completion message?|Yes, you can add that|---|Yes|---|
 |14.|Till what time do you want the product to be ready?|in 2 months or before that as soon as possible|---|---|Yes|
 |15.|What is your budget for this machine?|I can afford 3500rs for each machine|---|---|Yes|
-|16.|   |   |   |   |   |
-|17.|   |   |   |   |   |
-|18.|  |   |    |   |   |
-|19.|   |   |   |   |    |
-|20.|  |    |    |   |    |
+|16.|What should be the minimum capacity of  colour compartment?|1 litre capacity|Yes|---|---|
+|17.|What is the weight of the machine you are comfortable with to work with?|approx 1.5 to 2kgs|---|---| Yes|
+|18.|Do you want the machine to be operated on any wireless communication system?|i would like to have wireless connections with the computer|---| Yes|---|
+|19.|Do you want the machine to operate completely automatically or manually?|it should be fully automatically operated| Yes |---|---|
+|20.|Can we add a sound indicator to show wheather the paper is on proper place while drawing?| Yes we can have? |---| Yes |---|
 
 ## Clients objectives:
 |SL NO.|OBJECTIVES |
