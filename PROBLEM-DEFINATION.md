@@ -38,6 +38,7 @@
 
 ## clients constraints :
 |SL.NO|CONSTRAINTS|
+|---|------|
 |1.|the machine should complete the pattern in 1 hour|
 |2.|the size of the machine should be 4 * 4 sq foot |
 |3.|the machine should be water resistant |
