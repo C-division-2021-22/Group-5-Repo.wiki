@@ -41,7 +41,7 @@
 |1.|Indicator |Buzzer|LCD display |LED-Indicator|Speaker|
 |2.|Connection|Wifi|Bluetooth|Application|Direct wired|
 |3.|printing|paints|ink-cartridge|markers|colour-pens|
-|4.|actuating|stepper-motor|servo-motor|dc-motor|  -  |
+|4.|actuating|stepper-motor|servo-motor|dc-motor| -  |
 |5.|      |    |    |    |     |
 |6.|      |    |    |    |     |
 
