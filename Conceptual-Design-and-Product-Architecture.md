@@ -42,6 +42,6 @@
 |2.|Connection|Wifi|Bluetooth|Application|Direct wired|
 |3.|printing|paints|ink-cartridge|markers|colour-pens|
 |4.|actuating|stepper-motor|servo-motor|dc-motor| -  |
-|5.|      |    |    |    |     |
-|6.|      |    |    |    |     |
+|5.|designed on| wooden board| metal sheet| cardboard|A4 sheet  |
+|6.|support|steel rods| aluminium gantry plates| plastic rods   |     |
 
