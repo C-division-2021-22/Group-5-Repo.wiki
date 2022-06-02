@@ -13,7 +13,7 @@
 
 
 ## 2.3 : SUB SYSTEM IDENTIFIED 
-1 .INDICATION  
+1 .INDICATION 
 
    o Beeping after completion of pattern
 
@@ -40,8 +40,8 @@
 |-----|----------|-----|-------|------|------|
 |1.|Indicator |Buzzer|LCD display |LED-Indicator|Speaker|
 |2.|Connection|Wifi|Bluetooth|Application|Direct wired|
-|3.|      |    |    |    |     |
-|4.|      |    |    |    |     |
+|3.|printing|paints|ink-cartridge|markers|colour-pens|
+|4.|actuating|stepper-motor|servo-motor|dc-motor|  -  |
 |5.|      |    |    |    |     |
 |6.|      |    |    |    |     |
 
