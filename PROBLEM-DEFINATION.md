@@ -34,7 +34,7 @@
 |4.| the machine should be fully automatic |
 
 ### Problem definition 1.1 :
- design a fully automatic portable pattern drawing machine with 1 ltr colour tank capacity
+Design A fully automatic pattern drawing machine with 1 ltr colour tank capacity portable everywhere and easy to use  
 
 ## Clients constraints :
 |SL.NO|CONSTRAINTS|
@@ -61,6 +61,9 @@ design a fully automatic portable pattern drawing machine with 1 ltr colour tank
 |7.|machine should indicator to show wheater the paper is placed properly|
   
 ### Problem definition 1.3:
-design a fully automatic portable pattern drawing machine with colour them. machine should work on the both AC and DC supply, it should draw pattern on both ground and wall, it should use both dry and wet colours.it should work on wireless connections and it should have indicator to indicate when the machine ink is finished in the pen and wheater the paper is placed properly. and while completing the machine work....      
+design a fully automatic portable pattern drawing machine with colour them. machine should work on the both AC and DC supply, it should draw pattern on both ground and wall, it should use both dry and wet colours.it should work on wireless connections and it should have indicator to indicate when the machine ink is finished in the pen and wheater the paper is placed properly. and while completing the machine work.... 
+
+### Problem definition 1.4:
+       
 
 
