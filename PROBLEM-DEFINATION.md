@@ -52,8 +52,15 @@ design a fully automatic portable pattern drawing machine with 1 ltr colour tank
 ## Design functions :
 |SL.NO|functions|
 |---|------|
+|1.|i will use this machine to draw pattern as well as colour them|
+|2.|machine should work on the both rechargeable batteries and ac supply|
+|3.|machine should draw pattern on both ground and wall|
+|4.|machine should use both dry and wet colours to draw the pattern|
+|5.|machine should indicate when the ink is finished in the pen| 
+|6.|machine should work on wireless connections with the computer|
+|7.|machine should indicator to show wheater the paper is placed properly|
+  
+### Problem definition 1.3:
+design a fully automatic portable pattern drawing machine with colour them. machine should work on the both AC and DC supply, it should draw pattern on both ground and wall, it should use both dry and wet colours.it should work on wireless connections and it should have indicator to indicate when the machine ink is finished in the pen and wheater the paper is placed properly. and while completing the machine work....      
 
 
-
-
- 
