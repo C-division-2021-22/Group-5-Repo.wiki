@@ -34,7 +34,7 @@
 |4.| the machine should be fully automatic |
 
 ### Problem definition 1.1 :
-Design A fully automatic pattern drawing machine with 1 ltr colour tank capacity portable everywhere and easy to use  
+Design A fully automatic pattern drawing machine with 1 ltr colour tank capacity portable everywhere and easy to use.
 
 ## Clients constraints :
 |SL.NO|CONSTRAINTS|
@@ -47,7 +47,7 @@ Design A fully automatic pattern drawing machine with 1 ltr colour tank capacity
 |6.|the maximum weight of the machine should be 2 kg|
 
 ### Problem definition 1.2:
-design a fully automatic portable pattern drawing machine with 1 ltr colour tank capacity. The machine should complete the pattern in just 1 hour and the size of the machine should not exceed 4*4 sqfoot . The machine manufactured should be water resistant and the its weight should not exceed 2kgs.the budget of the machine should not exceed 3500rs and the machine should be manufactured within 2 months of time 
+Design A fully automatic pattern drawing machine with 1 ltr colour tank capacity portable everywhere and easy to use.The machine should complete the pattern in just 1 hour and the size of the machine should not exceed 4*4 sqfoot . The machine manufactured should be water resistant and the its weight should not exceed 2kgs.the budget of the machine should not exceed 3500rs and the machine should be manufactured within 2 months of time.
 
 ## Design functions :
 |SL.NO|functions|
@@ -61,9 +61,11 @@ design a fully automatic portable pattern drawing machine with 1 ltr colour tank
 |7.|machine should indicator to show wheater the paper is placed properly|
   
 ### Problem definition 1.3:
-design a fully automatic portable pattern drawing machine with colour them. machine should work on the both AC and DC supply, it should draw pattern on both ground and wall, it should use both dry and wet colours.it should work on wireless connections and it should have indicator to indicate when the machine ink is finished in the pen and wheater the paper is placed properly. and while completing the machine work.... 
+design a fully automatic portable pattern drawing machine. machine can work on  both AC and DC supply, it can draw pattern on both ground and wall, it can use both dry and wet colours.it can also work on wireless connections and it will also have indicator to indicate the ink level in the pen and a led indicator to show weather the paper is placed properly or not and a led indicator to display when the pattern is completely drawn.    
 
-### Problem definition 1.4:
+###  overall Problem definition 
+Design A fully automatic pattern drawing machine with 1 Ltr colour tank capacity portable everywhere and easy to use, it should complete the pattern in just 1 hour and the size of the machine should not exceed 4*4 sqfoot and the machine manufactured should be water resistant and , its weight should not exceed 2kgs.the budget of the machine should not exceed 3500rs and the machine should be manufactured within 2 months of time. The machine can work on  both AC and DC supply, it can draw pattern on both ground and wall, it can use both dry and wet colours.it can also work on wireless connections and it will also have indicator to indicate the ink level in the pen and a led indicator to show weather the paper is placed properly or not and a led indicator to display when the pattern is completely drawn.    
+
        
 
 
