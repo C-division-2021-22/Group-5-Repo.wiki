@@ -1,1 +1,2 @@
-Welcome to the Group-5-Repo wiki!
+# Welcome to the Group-5: 
+  "PATTERN MAKING MACHINE"
