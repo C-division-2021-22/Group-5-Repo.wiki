@@ -1,2 +1,2 @@
-# Welcome to the Group-5: 
+# WELCOME TO THE GROUP NUMBER 5: 
   "PATTERN MAKING MACHINE"
